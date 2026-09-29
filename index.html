@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -67,9 +67,8 @@
   <div class="cursor" id="cursor"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
-  <!-- ════════════════════
-        MOBILE DRAWER
-  ════════════════════ --><section class="hero" aria-label="Hero">
+  <!-- ── HERO ── -->
+  <section class="hero" aria-label="Hero">
     <div class="bg-script">
       <img src="main.svg" alt="nhyoochan in Ranjana Lipi script" />
     </div>
@@ -137,7 +136,6 @@
       document.body.style.cursor = 'auto';
     }
 
-    /* ── HEADER SCROLL ── */
     /* ── SCROLL REVEAL ── */
     const io = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
@@ -153,7 +151,7 @@
       return 1.06;
     }
     window.addEventListener('scroll', () => {
-      if (bgImg) bgImg.style.transform = `translate(-50%, -50%) translateY(${window.scrollY * 0.25}px) scale(${getScale()})`;
+      if (bgImg) bgImg.style.transform = `translateY(${window.scrollY * 0.25}px) scale(${getScale()})`;
     }, { passive: true });
   </script>
 
